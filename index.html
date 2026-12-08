@@ -1,0 +1,905 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>মাম্মি ও পাপা — Prachi's Pink World of Love 💕</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@400;500;600;700;800&family=Dancing+Script:wght@600;700&family=Quicksand:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Floating Pink Petals & Hearts Layer -->
+  <div id="floating-bg" aria-hidden="true"></div>
+  <div id="burst-layer" aria-hidden="true"></div>
+
+  <!-- Sticky Pink Navbar -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="brand">
+        <span class="brand-heart">💗</span>
+        <span>প্রাচী &bull; Mummy &amp; Paapa</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#characters">Characters</a>
+        <a href="#health">Health &amp; Care</a>
+        <a href="#reassurance">You Got Everything</a>
+        <a href="#song">Dedicated Song</a>
+        <a href="#messages">Cute Notes</a>
+        <a href="#memories">Memories</a>
+        <a href="#letter">Letter</a>
+      </nav>
+      <button id="music-toggle" class="btn-pill btn-soft" type="button" aria-pressed="false">
+        <span class="music-icon">🎵</span>
+        <span id="music-label">মিষ্টি সুর</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO & INTERACTIVE CHARACTERS -->
+    <section id="hero" class="hero-section">
+      <div class="container">
+        <div class="hero-badge">
+          <span>🌸 Made with 100% ভালোবাসা by Prachi 🌸</span>
+        </div>
+        <h1 class="hero-title">
+          আমার প্রিয় <span class="highlight-pink">মাম্মি ও পাপা</span>,<br />
+          This Pink World Is All For You!
+        </h1>
+        <p class="hero-subtitle">
+          তোমাদের হাসিই আমার সবচেয়ে বড় শক্তি। Look after your health, enjoy every moment,
+          আর মনে রেখো—<strong>you've got everything</strong>, কারণ তোমাদের প্রাচী সবসময় পাশে আছে! 💕
+        </p>
+
+        <!-- Interactive Character Stage -->
+        <div id="characters" class="character-stage">
+          <div class="stage-clouds" aria-hidden="true">
+            <span class="cloud c1">☁️</span>
+            <span class="cloud c2">🌸</span>
+            <span class="cloud c3">✨</span>
+            <span class="cloud c4">💖</span>
+          </div>
+
+          <div class="hug-counter-pill">
+            <span>🤗 আদরের Hug Counter:</span>
+            <strong id="hug-count">0</strong>
+            <span>বার</span>
+          </div>
+
+          <div class="characters-row" id="characters-row">
+            <!-- MUMMY CHARACTER -->
+            <div class="character-card" data-who="maa" tabindex="0" role="button" aria-label="Click Mummy character">
+              <div class="speech-bubble" id="bubble-maa">
+                হ্যাঁ সোনা, আমি একদম ভালো আছি! 💕
+              </div>
+              <div class="char-svg-wrap" id="svg-wrap-maa">
+                <svg class="char-svg" viewBox="0 0 220 270" xmlns="http://www.w3.org/2000/svg">
+                  <!-- Soft pink aura -->
+                  <circle cx="110" cy="145" r="88" fill="#FFD6E7" opacity="0.55" />
+                  <!-- Back hair -->
+                  <path d="M58 95 C52 145, 58 185, 72 195 L148 195 C162 185, 168 145, 162 95 C158 55, 62 55, 58 95 Z" fill="#2A141E" />
+                  <!-- Saree Body -->
+                  <path d="M62 248 C62 186, 78 164, 110 164 C142 164, 158 186, 158 248 Z" fill="#AD1457" />
+                  <!-- Maroon-pink blouse sleeve -->
+                  <ellipse cx="69" cy="186" rx="16" ry="15" fill="#6A1B3A" />
+                  <ellipse cx="151" cy="186" rx="16" ry="15" fill="#6A1B3A" />
+                  <!-- Saree Pallu drape -->
+                  <path d="M72 166 C90 198, 130 225, 156 248 L64 248 C66 212, 68 188, 72 166 Z" fill="#D81B60" />
+                  <!-- Gold-pink saree pattern lines -->
+                  <path d="M76 184 L126 248 M88 175 L146 248 M68 205 L104 248" stroke="#FCE4EC" stroke-width="2" stroke-dasharray="5 4" opacity="0.7" />
+                  <path d="M70 218 L142 200 M68 236 L152 218" stroke="#F8BBD0" stroke-width="1.6" opacity="0.65" />
+                  <!-- Neck & gold chain -->
+                  <rect x="99" y="142" width="22" height="26" rx="10" fill="#D99B7E" />
+                  <path d="M94 162 Q110 176 126 162" fill="none" stroke="#F9A8D4" stroke-width="3" />
+                  <circle cx="110" cy="171" r="3" fill="#FF80AB" />
+                  <!-- Arms & Bangles -->
+                  <g class="char-arm-left">
+                    <path d="M64 188 C52 210, 74 228, 96 225" fill="none" stroke="#D99B7E" stroke-width="13" stroke-linecap="round" />
+                    <!-- Red/Pink Bangles -->
+                    <path d="M79 220 L82 230 M84 220 L87 230 M89 220 L92 230" stroke="#F43F5E" stroke-width="3" stroke-linecap="round" />
+                  </g>
+                  <g class="char-arm-right">
+                    <path d="M156 188 C168 210, 146 228, 124 225" fill="none" stroke="#D99B7E" stroke-width="13" stroke-linecap="round" />
+                    <path d="M131 220 L128 230 M136 220 L133 230 M141 220 L138 230" stroke="#F43F5E" stroke-width="3" stroke-linecap="round" />
+                  </g>
+                  <!-- Head -->
+                  <ellipse cx="110" cy="108" rx="43" ry="45" fill="#DC9E82" />
+                  <!-- Ears & earrings -->
+                  <circle cx="67" cy="112" r="7" fill="#DC9E82" />
+                  <circle cx="153" cy="112" r="7" fill="#DC9E82" />
+                  <circle cx="67" cy="120" r="3.5" fill="#F472B6" />
+                  <circle cx="153" cy="120" r="3.5" fill="#F472B6" />
+                  <!-- Hair Top + Sindoor -->
+                  <path d="M66 104 C66 64, 154 64, 154 104 C142 84, 124 78, 110 83 C96 78, 78 84, 66 104 Z" fill="#2A141E" />
+                  <!-- Sindoor hairline -->
+                  <path d="M110 66 L110 84" stroke="#E11D48" stroke-width="4.5" stroke-linecap="round" />
+                  <!-- Bindi -->
+                  <circle cx="110" cy="94" r="3.8" fill="#E11D48" />
+                  <!-- Eyebrows -->
+                  <path d="M84 96 Q92 92 100 96" fill="none" stroke="#2A141E" stroke-width="2.5" stroke-linecap="round" />
+                  <path d="M120 96 Q128 92 136 96" fill="none" stroke="#2A141E" stroke-width="2.5" stroke-linecap="round" />
+                  <!-- Eyes (blinking group) -->
+                  <g class="char-eyes">
+                    <ellipse cx="92" cy="108" rx="5.2" ry="6" fill="#2A141E" />
+                    <circle cx="94" cy="106" r="2" fill="#FFFFFF" />
+                    <ellipse cx="128" cy="108" rx="5.2" ry="6" fill="#2A141E" />
+                    <circle cx="130" cy="106" r="2" fill="#FFFFFF" />
+                  </g>
+                  <!-- Blush cheeks -->
+                  <ellipse cx="81" cy="119" rx="8" ry="4.5" fill="#F472B6" opacity="0.55" />
+                  <ellipse cx="139" cy="119" rx="8" ry="4.5" fill="#F472B6" opacity="0.55" />
+                  <!-- Warm Smile -->
+                  <path d="M98 127 Q110 138 122 127" fill="none" stroke="#881337" stroke-width="3" stroke-linecap="round" />
+                </svg>
+              </div>
+              <div class="char-tag">
+                <span class="char-bengali">আমাদের মিষ্টি মাম্মি</span>
+                <span class="char-english">Queen Mummy 👑</span>
+              </div>
+            </div>
+
+            <!-- PRACHI CHARACTER (BLUE KURTA WITH PINK LOVE) -->
+            <div class="character-card char-center" data-who="prachi" tabindex="0" role="button" aria-label="Click Prachi character">
+              <div class="speech-bubble bubble-active" id="bubble-prachi">
+                মাম্মি আর পাপা, আমি তোমাদের খুব ভালোবাসি! 💗
+              </div>
+              <div class="char-svg-wrap" id="svg-wrap-prachi">
+                <svg class="char-svg" viewBox="0 0 220 270" xmlns="http://www.w3.org/2000/svg">
+                  <!-- Soft pink aura -->
+                  <circle cx="110" cy="145" r="92" fill="#FBCFE8" opacity="0.65" />
+                  <!-- Wavy shoulder-length hair -->
+                  <path d="M54 96 C44 138, 48 186, 68 198 L152 198 C172 186, 176 138, 166 96 C158 54, 62 54, 54 96 Z" fill="#23121A" />
+                  <!-- Royal Blue Kurta Body (from Photo 1!) -->
+                  <path d="M64 250 C64 186, 80 165, 110 165 C140 165, 156 186, 156 250 Z" fill="#1D4ED8" />
+                  <!-- Royal Blue Dupatta draped with pink-lace border -->
+                  <path d="M70 168 C88 205, 134 226, 156 250 L64 250 C64 218, 66 190, 70 168 Z" fill="#2563EB" />
+                  <path d="M71 170 C90 206, 134 226, 155 249" fill="none" stroke="#F9A8D4" stroke-width="3" stroke-dasharray="4 3" />
+                  <!-- Kurta sleeves -->
+                  <ellipse cx="70" cy="187" rx="15" ry="14" fill="#1E40AF" />
+                  <ellipse cx="150" cy="187" rx="15" ry="14" fill="#1E40AF" />
+                  <!-- Neck -->
+                  <rect x="100" y="143" width="20" height="25" rx="9" fill="#E3AA8D" />
+                  <!-- Arms holding a big glowing Pink Heart -->
+                  <g class="char-arm-left">
+                    <path d="M65 189 C48 206, 68 225, 92 220" fill="none" stroke="#E3AA8D" stroke-width="12" stroke-linecap="round" />
+                    <!-- Silver bangles -->
+                    <path d="M74 214 L77 224 M79 214 L82 224" stroke="#E2E8F0" stroke-width="2.5" stroke-linecap="round" />
+                  </g>
+                  <g class="char-arm-right">
+                    <path d="M155 189 C172 206, 152 225, 128 220" fill="none" stroke="#E3AA8D" stroke-width="12" stroke-linecap="round" />
+                  </g>
+                  <!-- Big Pink Heart held by Prachi -->
+                  <g class="held-heart">
+                    <path d="M110 236 C110 236, 86 220, 86 205 C86 196, 94 190, 102 193 C106 195, 109 199, 110 202 C111 199, 114 195, 118 193 C126 190, 134 196, 134 205 C134 220, 110 236, 110 236 Z" fill="#EC4899" stroke="#FFF1F6" stroke-width="2.5" />
+                    <circle cx="98" cy="202" r="2.5" fill="#FBCFE8" opacity="0.85" />
+                  </g>
+                  <!-- Head -->
+                  <ellipse cx="110" cy="108" rx="42" ry="44" fill="#E6AF92" />
+                  <!-- Ears & Cute Pink Jhumkas -->
+                  <circle cx="68" cy="112" r="6.5" fill="#E6AF92" />
+                  <circle cx="152" cy="112" r="6.5" fill="#E6AF92" />
+                  <path d="M68 118 L63 128 L73 128 Z" fill="#F472B6" />
+                  <path d="M152 118 L147 128 L157 128 Z" fill="#F472B6" />
+                  <!-- Hair Top -->
+                  <path d="M66 105 C67 62, 153 62, 154 105 C142 82, 125 78, 110 82 C94 78, 78 83, 66 105 Z" fill="#23121A" />
+                  <!-- Cute Pink Hair Clip -->
+                  <circle cx="137" cy="82" r="6.5" fill="#EC4899" />
+                  <circle cx="137" cy="82" r="2.5" fill="#FDF2F8" />
+                  <!-- Small Bindi -->
+                  <circle cx="110" cy="93" r="2.6" fill="#DB2777" />
+                  <!-- Eyebrows -->
+                  <path d="M84 95 Q92 90 100 95" fill="none" stroke="#23121A" stroke-width="2.3" stroke-linecap="round" />
+                  <path d="M120 95 Q128 90 136 95" fill="none" stroke="#23121A" stroke-width="2.3" stroke-linecap="round" />
+                  <!-- Sparkling Eyes -->
+                  <g class="char-eyes">
+                    <ellipse cx="92" cy="107" rx="5.5" ry="6.5" fill="#23121A" />
+                    <circle cx="94" cy="104.5" r="2.2" fill="#FFFFFF" />
+                    <circle cx="90" cy="110" r="1" fill="#FFFFFF" />
+                    <ellipse cx="128" cy="107" rx="5.5" ry="6.5" fill="#23121A" />
+                    <circle cx="130" cy="104.5" r="2.2" fill="#FFFFFF" />
+                    <circle cx="126" cy="110" r="1" fill="#FFFFFF" />
+                  </g>
+                  <!-- Rosy Pink Cheeks -->
+                  <ellipse cx="81" cy="118" rx="8.5" ry="4.8" fill="#F472B6" opacity="0.6" />
+                  <ellipse cx="139" cy="118" rx="8.5" ry="4.8" fill="#F472B6" opacity="0.6" />
+                  <!-- Bright Smile -->
+                  <path d="M97 125 Q110 139 123 125" fill="#FFFFFF" stroke="#9D174D" stroke-width="2.6" stroke-linecap="round" />
+                </svg>
+              </div>
+              <div class="char-tag">
+                <span class="char-bengali">তোমাদের প্রাচী</span>
+                <span class="char-english">Blue Kurta Girl 💙💗</span>
+              </div>
+            </div>
+
+            <!-- PAAPA CHARACTER (PINK KURTA, GLASSES & MUSTACHE) -->
+            <div class="character-card" data-who="baba" tabindex="0" role="button" aria-label="Click Paapa character">
+              <div class="speech-bubble" id="bubble-baba">
+                তুমি খুশি থাকলেই আমার সব পাওয়া! 🌸
+              </div>
+              <div class="char-svg-wrap" id="svg-wrap-baba">
+                <svg class="char-svg" viewBox="0 0 220 270" xmlns="http://www.w3.org/2000/svg">
+                  <!-- Soft pink aura -->
+                  <circle cx="110" cy="145" r="88" fill="#FFD6E7" opacity="0.55" />
+                  <!-- Soft Pink Kurta Body (from Photo 2!) -->
+                  <path d="M60 250 C60 184, 78 164, 110 164 C142 164, 160 184, 160 250 Z" fill="#F9A8D4" />
+                  <!-- Kurta Collar & Placket -->
+                  <path d="M97 164 L110 176 L123 164" fill="none" stroke="#DB2777" stroke-width="2.5" />
+                  <line x1="110" y1="176" x2="110" y2="215" stroke="#DB2777" stroke-width="2" />
+                  <circle cx="110" cy="188" r="2.2" fill="#BE185D" />
+                  <circle cx="110" cy="202" r="2.2" fill="#BE185D" />
+                  <!-- Kurta sleeves -->
+                  <ellipse cx="67" cy="187" rx="16" ry="15" fill="#F472B6" />
+                  <ellipse cx="153" cy="187" rx="16" ry="15" fill="#F472B6" />
+                  <!-- Neck -->
+                  <rect x="98" y="142" width="24" height="25" rx="10" fill="#CF9070" />
+                  <!-- Arms -->
+                  <g class="char-arm-left">
+                    <path d="M62 189 C50 212, 72 228, 94 224" fill="none" stroke="#CF9070" stroke-width="13" stroke-linecap="round" />
+                  </g>
+                  <g class="char-arm-right">
+                    <path d="M158 189 C170 212, 148 228, 126 224" fill="none" stroke="#CF9070" stroke-width="13" stroke-linecap="round" />
+                  </g>
+                  <!-- Head -->
+                  <ellipse cx="110" cy="106" rx="43" ry="45" fill="#D39475" />
+                  <!-- Ears -->
+                  <circle cx="67" cy="110" r="7" fill="#D39475" />
+                  <circle cx="153" cy="110" r="7" fill="#D39475" />
+                  <!-- Neat Hair with side part -->
+                  <path d="M67 98 C66 60, 154 60, 153 98 C144 78, 126 75, 102 79 C84 82, 74 86, 67 98 Z" fill="#22151C" />
+                  <!-- Eyebrows -->
+                  <path d="M82 94 Q92 90 101 94" fill="none" stroke="#22151C" stroke-width="2.8" stroke-linecap="round" />
+                  <path d="M119 94 Q128 90 138 94" fill="none" stroke="#22151C" stroke-width="2.8" stroke-linecap="round" />
+                  <!-- Eyes -->
+                  <g class="char-eyes">
+                    <ellipse cx="92" cy="106" rx="5" ry="5.5" fill="#22151C" />
+                    <circle cx="94" cy="104" r="1.8" fill="#FFFFFF" />
+                    <ellipse cx="128" cy="106" rx="5" ry="5.5" fill="#22151C" />
+                    <circle cx="130" cy="104" r="1.8" fill="#FFFFFF" />
+                  </g>
+                  <!-- Rectangular Glasses (Baba's signature!) -->
+                  <rect x="78" y="97" width="27" height="18" rx="4" fill="#FFFFFF" fill-opacity="0.18" stroke="#4A0E2E" stroke-width="2.6" />
+                  <rect x="115" y="97" width="27" height="18" rx="4" fill="#FFFFFF" fill-opacity="0.18" stroke="#4A0E2E" stroke-width="2.6" />
+                  <line x1="105" y1="105" x2="115" y2="105" stroke="#4A0E2E" stroke-width="2.6" />
+                  <line x1="68" y1="104" x2="78" y2="104" stroke="#4A0E2E" stroke-width="2.2" />
+                  <line x1="142" y1="104" x2="152" y2="104" stroke="#4A0E2E" stroke-width="2.2" />
+                  <!-- Blush -->
+                  <ellipse cx="80" cy="118" rx="7.5" ry="4" fill="#F472B6" opacity="0.45" />
+                  <ellipse cx="140" cy="118" rx="7.5" ry="4" fill="#F472B6" opacity="0.45" />
+                  <!-- Neat Mustache -->
+                  <path d="M95 123 Q110 116 125 123 Q118 127 110 124 Q102 127 95 123 Z" fill="#22151C" />
+                  <!-- Gentle Proud Smile -->
+                  <path d="M100 131 Q110 139 120 131" fill="none" stroke="#881337" stroke-width="2.6" stroke-linecap="round" />
+                </svg>
+              </div>
+              <div class="char-tag">
+                <span class="char-bengali">আমাদের সুপারহিরো পাপা</span>
+                <span class="char-english">Hero Paapa 🌟</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Character Action Controls -->
+          <div class="character-controls">
+            <button id="btn-hug" class="btn-pill btn-primary" type="button">
+              🤗 Send Big Hug &bull; জড়িয়ে ধরি
+            </button>
+            <button id="btn-ask-maa" class="btn-pill btn-soft" type="button">
+              💐 Ask Mummy &bull; মাম্মি কেমন আছো?
+            </button>
+            <button id="btn-ask-baba" class="btn-pill btn-soft" type="button">
+              🍵 Ask Paapa &bull; পাপা কেমন আছো?
+            </button>
+            <button id="btn-bless" class="btn-pill btn-soft" type="button">
+              🌺 Blessings &bull; আশীর্বাদ
+            </button>
+          </div>
+          <p class="stage-hint">💡 Tip: Tap directly on Mummy, Prachi, or Paapa to hear cute messages!</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- HEALTH & CARE TRACKER SECTION -->
+    <section id="health" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-pill">🩺 স্বাস্থ্য ও যত্ন &bull; Health &amp; Care</span>
+          <h2>নিজেদের খেয়াল রেখো &mdash; Take Care of Your Health!</h2>
+          <p>
+            তোমরা সুস্থ থাকলে তবেই আমি নিশ্চিন্তে হাসতে পারি। Tick off your daily care habits below, মাম্মি ও পাপা!
+          </p>
+        </div>
+
+        <div class="health-grid">
+          <!-- Interactive Daily Checklist -->
+          <div class="pink-card checklist-card">
+            <div class="checklist-top">
+              <div>
+                <h3>আজকের যত্ন স্কোর &bull; Today's Care Meter</h3>
+                <p class="muted-pink">Complete all 6 for a special pink surprise from Prachi!</p>
+              </div>
+              <div class="score-badge" id="care-score-text">0 / 6 💖</div>
+            </div>
+
+            <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+              <div class="progress-fill" id="care-progress-bar"></div>
+            </div>
+
+            <div class="checklist-items" id="checklist-items">
+              <label class="care-item">
+                <input type="checkbox" data-task="water" />
+                <span class="custom-check">💗</span>
+                <span class="care-text">
+                  <strong>💧 জল খাওয়া (Drink Enough Water)</strong>
+                  <small>এক গ্লাস জল খেয়ে নাও তো! Stay hydrated all day.</small>
+                </span>
+              </label>
+
+              <label class="care-item">
+                <input type="checkbox" data-task="meds" />
+                <span class="custom-check">💗</span>
+                <span class="care-text">
+                  <strong>💊 সময়ে ওষুধ খাওয়া (Medicines on Time)</strong>
+                  <small>একদম ভুলো না! Take your vitamins &amp; medicines right on time.</small>
+                </span>
+              </label>
+
+              <label class="care-item">
+                <input type="checkbox" data-task="walk" />
+                <span class="custom-check">💗</span>
+                <span class="care-text">
+                  <strong>🚶‍♀️ হালকা হাঁটা (Morning / Evening Walk)</strong>
+                  <small>তাজা বাতাসে ১০-১৫ মিনিট হাঁটলে শরীর একদম ঝরঝরে থাকবে!</small>
+                </span>
+              </label>
+
+              <label class="care-item">
+                <input type="checkbox" data-task="food" />
+                <span class="custom-check">💗</span>
+                <span class="care-text">
+                  <strong>🥗 পুষ্টিকর খাবার ও ফল (Healthy Meals &amp; Fruits)</strong>
+                  <small>খালি পেটে একদম থেকো না! Eat warm, nourishing food.</small>
+                </span>
+              </label>
+
+              <label class="care-item">
+                <input type="checkbox" data-task="rest" />
+                <span class="custom-check">💗</span>
+                <span class="care-text">
+                  <strong>😴 পর্যাপ্ত বিশ্রাম (Proper Rest &amp; Sleep)</strong>
+                  <small>কাজ একটু কমিয়ে নিজেদের শরীরকে আরাম দাও আজকে!</small>
+                </span>
+              </label>
+
+              <label class="care-item">
+                <input type="checkbox" data-task="smile" />
+                <span class="custom-check">💗</span>
+                <span class="care-text">
+                  <strong>😊 মন খুলে হাসা (Smile &amp; Zero Stress)</strong>
+                  <small>কোনো চিন্তা করবে না—Prachi is always cheering for you!</small>
+                </span>
+              </label>
+            </div>
+
+            <div class="checklist-footer">
+              <p id="care-celebration" class="care-celebration">
+                প্রতিটি টিক দিলে প্রাচী অনেক খুশি হবে! 💕
+              </p>
+              <button id="reset-care" class="btn-link" type="button">Reset Today's List</button>
+            </div>
+          </div>
+
+          <!-- Personal Care Cards for Mummy & Paapa -->
+          <div class="personal-care-col">
+            <div class="pink-card care-note-card">
+              <div class="card-emoji">🌸</div>
+              <h3>মাম্মির জন্য স্পেশাল যত্ন (For Mummy)</h3>
+              <ul>
+                <li><strong>কাজ একটু কমাও মাম্মি:</strong> You take care of everyone—now let everyone take care of you!</li>
+                <li><strong>হাঁটু ও কোমরের খেয়াল রেখো:</strong> Don't stand for too long; sit and rest comfortably.</li>
+                <li><strong>চা আর জল সময়ে খেও:</strong> Never skip meals while taking care of the home!</li>
+              </ul>
+            </div>
+
+            <div class="pink-card care-note-card">
+              <div class="card-emoji">🌷</div>
+              <h3>পাপার জন্য স্পেশাল যত্ন (For Paapa)</h3>
+              <ul>
+                <li><strong>বেশি টেনশন একদম নয়:</strong> Leave worries behind—সবকিছু ঠিক আছে আর ঠিক থাকবে!</li>
+                <li><strong>হেলথ চেকআপ আর বিশ্রাম:</strong> Check BP &amp; routine health on time, and sleep well.</li>
+                <li><strong>নিজের জন্য একটু সময়:</strong> Enjoy your favorite tea, music, and peaceful walks!</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- YOU GOT EVERYTHING SECTION -->
+    <section id="reassurance" class="section section-tinted">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-pill">✨ সবকিছু আছে &bull; You've Got Everything</span>
+          <h2>কোনো কিছুর চিন্তা নেই — You Have Everything!</h2>
+          <p>
+            Whenever you feel tired or worried, read these 4 pink promises from your daughter Prachi:
+          </p>
+        </div>
+
+        <div class="promise-grid">
+          <article class="pink-card promise-card">
+            <div class="promise-icon">🏡</div>
+            <h3>আমি সবসময় আছি</h3>
+            <p class="promise-en">Always By Your Side</p>
+            <p>
+              দিন হোক বা রাত, বড় হোক বা ছোট—whatever you need, just call me. তোমাদের মেয়ে প্রাচী সবসময়ের জন্য পাশে আছে।
+            </p>
+          </article>
+
+          <article class="pink-card promise-card">
+            <div class="promise-icon">🎀</div>
+            <h3>এখন নিজেদের সময়</h3>
+            <p class="promise-en">Time To Pamper Yourselves</p>
+            <p>
+              সারাজীবন আমাদের জন্য এত করেছো! Now it's your turn to eat well, dress up pretty, travel, and enjoy life peacefully.
+            </p>
+          </article>
+
+          <article class="pink-card promise-card">
+            <div class="promise-icon">🛡️</div>
+            <h3>কোনো অভাব নেই</h3>
+            <p class="promise-en">You've Got Everything</p>
+            <p>
+              God's grace and our family's love surround you. তোমাদের কিছু ভাবতে হবে না—you are safe, loved, and taken care of.
+            </p>
+          </article>
+
+          <article class="pink-card promise-card">
+            <div class="promise-icon">💖</div>
+            <h3>তোমরাই আমার পৃথিবী</h3>
+            <p class="promise-en">My Whole Universe</p>
+            <p>
+              মাম্মি আর পাপা, তোমাদের মুখে একটুকরো হাসি দেখলেই আমার মন ভরে যায়। Stay healthy forever for your Prachi!
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEDICATED SONG PLAYER SECTION -->
+    <section id="song" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-pill">🎶 তোমাদের জন্য আসল গান &bull; Real Songs Dedicated to You</span>
+          <h2>মাম্মি ও পাপার জন্য প্রাচীর গানের উপহার — Real Songs Dedicated to Mummy &amp; Paapa</h2>
+          <p>
+            এই প্রিয় গানগুলো আমি তোমাদের দুজনকে উৎসর্গ করছি! Tap any song below to listen to the real vocal song, বা নিচে পিঙ্ক প্লেয়ারে সুর শোনো 💕
+          </p>
+        </div>
+
+        <!-- 4 Real Dedicated Songs Playlist -->
+        <div class="real-songs-grid">
+          <article class="pink-card real-song-card">
+            <div class="song-badge-row">
+              <span class="song-for-pill">🌟 For Paapa &amp; Prachi</span>
+              <span class="song-lang-pill">বাংলা গান</span>
+            </div>
+            <h3>আয় খুকু আয় (Aay Khuku Aay)</h3>
+            <p class="song-artist">Hemanta Mukherjee &amp; Sravanti Mazumder</p>
+            <blockquote class="song-quote">
+              &ldquo;আয় খুকু আয়...&rdquo; &mdash; পাপা আর মেয়ের চিরন্তন ভালোবাসার সবচেয়ে মিষ্টি গান।
+            </blockquote>
+            <div class="song-listen-links">
+              <a
+                class="btn-pill btn-primary btn-sm"
+                href="https://www.youtube.com/results?search_query=Aay+Khuku+Aay+Hemanta+Mukherjee+Sravanti+Mazumder"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                ▶ Listen Real Song
+              </a>
+              <a
+                class="btn-pill btn-soft btn-sm"
+                href="https://music.youtube.com/search?q=Aay+Khuku+Aay+Hemanta+Mukherjee"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                🎵 YT Music
+              </a>
+            </div>
+          </article>
+
+          <article class="pink-card real-song-card">
+            <div class="song-badge-row">
+              <span class="song-for-pill">👑 For Queen Mummy</span>
+              <span class="song-lang-pill">বাংলা গান</span>
+            </div>
+            <h3>মা মাগো মা আমি এলাম তোমার কোলে</h3>
+            <p class="song-artist">Manna Dey (Lyrics: Pulak Bandyopadhyay)</p>
+            <blockquote class="song-quote">
+              &ldquo;মা মাগো মা আমি এলাম তোমার কোলে...&rdquo; &mdash; মাম্মির কোলেই পৃথিবীর সব শান্তি।
+            </blockquote>
+            <div class="song-listen-links">
+              <a
+                class="btn-pill btn-primary btn-sm"
+                href="https://www.youtube.com/results?search_query=Ma+Mago+Ma+Ami+Elem+Tomar+Kole+Manna+Dey"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                ▶ Listen Real Song
+              </a>
+              <a
+                class="btn-pill btn-soft btn-sm"
+                href="https://music.youtube.com/search?q=Ma+Mago+Ma+Manna+Dey"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                🎵 YT Music
+              </a>
+            </div>
+          </article>
+
+          <article class="pink-card real-song-card">
+            <div class="song-badge-row">
+              <span class="song-for-pill">🌸 For Sweet Mummy</span>
+              <span class="song-lang-pill">Hindi Classic</span>
+            </div>
+            <h3>Tu Kitni Achhi Hai, O Maa</h3>
+            <p class="song-artist">Lata Mangeshkar &bull; Raja Aur Runk (1968)</p>
+            <blockquote class="song-quote">
+              &ldquo;Tu kitni achhi hai, tu kitni bholi hai, pyaari pyaari hai, o Maa...&rdquo;
+            </blockquote>
+            <div class="song-listen-links">
+              <a
+                class="btn-pill btn-primary btn-sm"
+                href="https://www.youtube.com/results?search_query=Tu+Kitni+Achhi+Hai+Lata+Mangeshkar+Raja+Aur+Runk"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                ▶ Listen Real Song
+              </a>
+              <a
+                class="btn-pill btn-soft btn-sm"
+                href="https://music.youtube.com/search?q=Tu+Kitni+Achhi+Hai+Lata+Mangeshkar"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                🎵 YT Music
+              </a>
+            </div>
+          </article>
+
+          <article class="pink-card real-song-card">
+            <div class="song-badge-row">
+              <span class="song-for-pill">💐 For Hero Paapa</span>
+              <span class="song-lang-pill">Hindi Classic</span>
+            </div>
+            <h3>Papa Mere Papa</h3>
+            <p class="song-artist">Sonu Nigam, Shreya Ghoshal &amp; Baby Aparna &bull; Main Aisa Hi Hoon</p>
+            <blockquote class="song-quote">
+              To my superhero Paapa &mdash; thank you for holding my hand through everything! 💗
+            </blockquote>
+            <div class="song-listen-links">
+              <a
+                class="btn-pill btn-primary btn-sm"
+                href="https://www.youtube.com/results?search_query=Papa+Mere+Papa+Sonu+Nigam+Shreya+Ghoshal"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                ▶ Listen Real Song
+              </a>
+              <a
+                class="btn-pill btn-soft btn-sm"
+                href="https://music.youtube.com/search?q=Papa+Mere+Papa+Sonu+Nigam"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                🎵 YT Music
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <div class="pink-card song-stage">
+          <div class="song-left">
+            <div class="vinyl-box">
+              <div class="tonearm" id="tonearm" aria-hidden="true"></div>
+              <div class="vinyl-disc" id="vinyl-disc">
+                <div class="vinyl-grooves"></div>
+                <div class="vinyl-center">
+                  <span>💗</span>
+                  <small>Mummy &amp; Paapa</small>
+                </div>
+              </div>
+            </div>
+
+            <div class="waveform-bars" id="waveform-bars" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+
+          <div class="song-right">
+            <div class="track-tabs" role="tablist" aria-label="Dedicated song selection">
+              <button class="track-tab active" type="button" data-track="0" role="tab" aria-selected="true">
+                🎹 Soft Tribute: মাম্মি ও পাপার হাসি
+              </button>
+              <button class="track-tab" type="button" data-track="1" role="tab" aria-selected="false">
+                🌸 Evening Tune: মাম্মি ও পাপার মিষ্টি সুর
+              </button>
+            </div>
+
+            <div class="song-meta">
+              <h3 id="song-title">মাম্মি ও পাপার হাসি (Prachi's Dedication)</h3>
+              <p id="song-subtitle" class="muted-pink">
+                Built-in calming music player (or load any MP3 song below!) 💗
+              </p>
+            </div>
+
+            <!-- Synchronized Bengali + English Lyrics -->
+            <div class="lyrics-box" id="lyrics-box" aria-live="polite">
+              <p class="lyric-line active" data-line="0">
+                🎵 তোমরা আমার আকাশ, তোমরা আমার ভোরের আলো...
+              </p>
+              <p class="lyric-line" data-line="1">
+                You are my whole world, Mummy &amp; Paapa, my safest home...
+              </p>
+              <p class="lyric-line" data-line="2">
+                শরীরের যত্ন নিও, একটু বেশি হেসো আজ...
+              </p>
+              <p class="lyric-line" data-line="3">
+                You've got everything, আর তোমাদের প্রাচী সবসময় পাশে আছে 💕
+              </p>
+            </div>
+
+            <!-- Player Controls & Progress -->
+            <div class="player-controls">
+              <button id="song-play-btn" class="btn-pill btn-primary" type="button">
+                ▶ Play Tribute Tune &bull; সুর শোনো
+              </button>
+              <label class="volume-control">
+                <span>🔊</span>
+                <input id="song-volume" type="range" min="0" max="100" value="75" aria-label="Song volume" />
+              </label>
+            </div>
+
+            <div class="song-progress-wrap">
+              <span id="song-time-cur" class="time-label">0:00</span>
+              <div class="progress-track song-track">
+                <div class="progress-fill" id="song-progress-bar"></div>
+              </div>
+              <span id="song-time-tot" class="time-label">0:16</span>
+            </div>
+
+            <div class="custom-audio-row">
+              <label class="custom-audio-btn" for="custom-song-file">
+                📂 অথবা ডাউনলোড করা আসল MP3 গান এখানে চালাও (Play Any Saved Song MP3)
+              </label>
+              <input id="custom-song-file" type="file" accept="audio/*" hidden />
+              <span id="custom-song-name" class="muted-pink"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CUTE MESSAGES & LOVE JAR SECTION -->
+    <section id="messages" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-pill">💌 ভালোবাসার ঝুড়ি &bull; Cute Notes</span>
+          <h2>মিষ্টি মেসেজ ও ভালোবাসার ঝুড়ি — Cute Messages For You</h2>
+          <p>
+            Tap the pink Love Jar whenever you want an instant smile from Prachi!
+          </p>
+        </div>
+
+        <div class="messages-layout">
+          <!-- Interactive Love Jar -->
+          <div class="pink-card love-jar-card">
+            <div class="jar-visual" id="jar-btn" role="button" tabindex="0" aria-label="Pull a cute message from the Pink Love Jar">
+              <div class="jar-lid">🎀</div>
+              <div class="jar-body">
+                <span class="jar-hearts">💗 💖 💕</span>
+                <span class="jar-title">প্রাচীর ভালোবাসার ঝুড়ি</span>
+                <span class="jar-cta">Tap to open a note!</span>
+              </div>
+            </div>
+
+            <div class="drawn-note" id="drawn-note" aria-live="polite">
+              <span class="drawn-label">✨ Today's Cute Note:</span>
+              <p id="drawn-note-text">
+                "মাম্মি আর পাপা, আজকে একটু তাড়াতাড়ি বিশ্রাম নিও! Sending you 1,000 pink hugs! 🤗💗"
+              </p>
+            </div>
+
+            <button id="next-note-btn" class="btn-pill btn-primary" type="button">
+              💌 Pick Another Cute Message
+            </button>
+          </div>
+
+          <!-- Pinned Pink Sticky Notes + Reply Box -->
+          <div class="notes-right">
+            <div class="sticky-grid">
+              <div class="sticky-note s1">
+                <span>🌼</span>
+                <p><strong>মাম্মি:</strong> তোমার হাতের রান্না পৃথিবীর সেরা! কিন্তু আজকে একটু রেস্ট নাও প্লিজ 💕</p>
+              </div>
+              <div class="sticky-note s2">
+                <span>🌟</span>
+                <p><strong>পাপা:</strong> You are my real-life superhero! নিজের শরীরের যত্ন নিও কিন্তু 🩺💗</p>
+              </div>
+              <div class="sticky-note s3">
+                <span>🫖</span>
+                <p><strong>Tea Time:</strong> দুজনে একসাথে গরম চা আর গল্প করো! Don't skip snack time 🌸</p>
+              </div>
+              <div class="sticky-note s4">
+                <span>😤💗</span>
+                <p><strong>Cute Warning:</strong> ওষুধ আর জল না খেলে প্রাচী কিন্তু খুব রাগ করবে! Love youuu!</p>
+              </div>
+            </div>
+
+            <!-- Mummy & Paapa Reply Pad -->
+            <div class="pink-card reply-card">
+              <h3>📝 মাম্মি ও পাপার উত্তর (Write a Cute Note Back to Prachi!)</h3>
+              <form id="reply-form" class="reply-form">
+                <input
+                  id="reply-input"
+                  type="text"
+                  maxlength="140"
+                  placeholder="Write a sweet message... যেমন: আমরা ভালো আছি সোনা! 💕"
+                  required
+                />
+                <button class="btn-pill btn-primary" type="submit">Save 💖</button>
+              </form>
+              <ul id="reply-list" class="reply-list"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SWEET MEMORIES PHOTO GALLERY -->
+    <section id="memories" class="section section-tinted">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-pill">📸 আমাদের মিষ্টি স্মৃতি &bull; Cherished Photos</span>
+          <h2>আমাদের সুন্দর মুহূর্ত — Our Favorite Memories</h2>
+          <p>Tap any photo to zoom in with a special note from Prachi!</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="polaroid" data-img="assets/maa-prachi.jpg" data-caption="নীল কুর্তায় আমি আর আমার সবচেয়ে প্রিয় মাম্মি 💙💗 — Always holding your hand, Mummy!">
+            <div class="tape">🎀</div>
+            <img src="assets/maa-prachi.jpg" alt="Prachi in blue kurta holding hands with Mummy by the river" />
+            <figcaption>
+              <strong>Mummy &amp; Me (Blue Kurta) 💙💗</strong>
+              <span>নীল কুর্তায় আমি আর আমার লক্ষ্মী মাম্মি — My comfort person forever!</span>
+            </figcaption>
+          </figure>
+
+          <figure class="polaroid" data-img="assets/baba-prachi.jpg" data-caption="আমার সুপারহিরো পাপা পুজোর ডাউরা মাথায় নিয়ে! 🌸 — So proud to be your daughter, Paapa.">
+            <div class="tape">🌸</div>
+            <img src="assets/baba-prachi.jpg" alt="Prachi holding puja tray next to Paapa in pink kurta carrying basket" />
+            <figcaption>
+              <strong>Paapa &amp; Me at Ghat Puja 🌸</strong>
+              <span>পিঙ্ক কুর্তায় আমার হিরো পাপা — Strength, grace, and endless love!</span>
+            </figcaption>
+          </figure>
+
+          <figure class="polaroid" data-img="assets/maa-baba.jpg" data-caption="পৃথিবীর সবচেয়ে সুন্দর জুটি — মাম্মি ও পাপা ❤️ — Stay happy & healthy together forever!">
+            <div class="tape">💖</div>
+            <img src="assets/maa-baba.jpg" alt="Mummy and Paapa smiling together by the river" />
+            <figcaption>
+              <strong>The Best Pair in the World 💕</strong>
+              <span>মাম্মি আর পাপা একসাথে — My biggest blessing in life!</span>
+            </figcaption>
+          </figure>
+
+          <figure class="polaroid" data-img="assets/baba-prachi-festive.jpg" data-caption="গোলাপি আলোর মাঝে পাপা আর আমি ✨ — Always my proudest smile beside you, Paapa!">
+            <div class="tape">✨</div>
+            <img src="assets/baba-prachi-festive.jpg" alt="Prachi in peach saree smiling beside Paapa against pink fairy lights" />
+            <figcaption>
+              <strong>Pink Lights &amp; Smiles ✨</strong>
+              <span>গোলাপি আলোর মাঝে পাপা আর আমি — Pure festive joy!</span>
+            </figcaption>
+          </figure>
+
+          <figure class="polaroid" data-img="assets/maa-prachi-hug.jpg" data-caption="মাম্মির কোল আর আদর — Cheek-to-cheek hugs with Mummy are my favorite medicine 💕">
+            <div class="tape">🌷</div>
+            <img src="assets/maa-prachi-hug.jpg" alt="Prachi and Mummy hugging tightly cheek to cheek" />
+            <figcaption>
+              <strong>Warmest Hug With Mummy 🌷</strong>
+              <span>মাম্মির আদর — The sweetest comfort in the entire world!</span>
+            </figcaption>
+          </figure>
+
+          <figure class="polaroid" data-img="assets/sumati-bhavan.jpg" data-caption="আমাদের মিষ্টি বাড়ি 'সুমতি ভবন' ও তুলসী তলায় পাপা আর আমি 🏡🌿 — Home is where Mummy & Paapa are!">
+            <div class="tape">🏡</div>
+            <img src="assets/sumati-bhavan.jpg" alt="Prachi and Paapa smiling outside their home Sumati Bhavan near the Tulsi plant" />
+            <figcaption>
+              <strong>সুমতি ভবন &bull; Our Sweet Home 🏡</strong>
+              <span>তুলসী তলায় পাপা আর আমি — Where all our love lives!</span>
+            </figcaption>
+          </figure>
+
+          <figure class="polaroid" data-img="assets/dream-home-view.jpg" data-caption="স্বপ্নের দিকে একসাথে তাকিয়ে — Looking toward bright tomorrows with Paapa 🌟💖">
+            <div class="tape">🌟</div>
+            <img src="assets/dream-home-view.jpg" alt="Prachi and Paapa standing side by side looking ahead toward a new building" />
+            <figcaption>
+              <strong>Dreaming Together 🌟</strong>
+              <span>ভবিষ্যতের সুন্দর স্বপ্ন — Always walking forward together!</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- HEARTFELT SEALED LETTER -->
+    <section id="letter" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-pill">✉️ প্রাচীর মনের কথা &bull; Personal Letter</span>
+          <h2>একটি বিশেষ চিঠি — A Letter From Prachi</h2>
+        </div>
+
+        <div class="envelope-wrapper">
+          <button id="open-letter-btn" class="envelope-seal" type="button" aria-expanded="false">
+            <span class="seal-heart">💗</span>
+            <span class="seal-text">Click to Open Prachi's Letter &bull; চিঠিটা খোলো</span>
+          </button>
+
+          <div id="letter-paper" class="letter-paper" hidden>
+            <div class="letter-deco">🌸 💕 🌸</div>
+            <p class="letter-salutation">প্রিয় মাম্মি ও পাপা (Dearest Mummy &amp; Paapa),</p>
+            <p>
+              হয়তো প্রতিদিন মুখে বলে ওঠা হয় না, কিন্তু আমি তোমাদের দুজনকে কতটা ভালোবাসি তা ভাষায় বোঝানো যাবে না।
+              You both have given me everything—love, warmth, strength, and endless blessings.
+            </p>
+            <p>
+              এখন আমার একটাই অনুরোধ—<strong>প্লিজ নিজেদের শরীর ও মনের খুব যত্ন নিও</strong>। সময়মতো খাওয়া, জল খাওয়া,
+              ওষুধ আর বিশ্রাম একদম মিস করবে না। তোমাদের কোনো কিছুর চিন্তা করতে হবে না—you've got everything, আর আমি সবসময় তোমাদের পাশে আছি।
+            </p>
+            <p>
+              Keep smiling just like in our photos. তোমাদের হাসি দেখলেই আমার সব মন খারাপ ভালো হয়ে যায়।
+              Stay healthy, stay happy, and never forget how deeply you are loved!
+            </p>
+            <p class="letter-sign">
+              ইতি, তোমাদের আদরের মেয়ে,<br />
+              <strong>প্রাচী (Your Prachi) 💕</strong>
+            </p>
+
+            <div class="letter-actions">
+              <button id="send-kisses-btn" class="btn-pill btn-primary" type="button">
+                💋 Shower 100 Pink Hearts!
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>
+      Made with endless pink ভালোবাসা by <strong>Prachi</strong> for <strong>Mummy &amp; Paapa</strong> 💗🌸✨
+    </p>
+  </footer>
+
+  <!-- Lightbox Modal for Photos -->
+  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Photo view">
+    <div class="lightbox-card">
+      <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Close photo">✕</button>
+      <img id="lightbox-img" src="" alt="Memory" />
+      <p id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
